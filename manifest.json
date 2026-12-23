@@ -1,0 +1,15 @@
+{
+  "name": "王道・わかる中学数学",
+  "short_name": "わかる中学数学",
+  "description": "中学数学を全28章で学ぶ電子読本。教科書表記の数式、スライダー実験、自動生成ドリル、固定間隔の復習キュー、読み上げつき。",
+  "lang": "ja",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    { "src": "jm_icon_180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "jm_icon_512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
